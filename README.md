@@ -1,1 +1,45 @@
-# stonardbanda.github.io
+# Stonard Banda — Interactive Portfolio
+
+A premium dark-and-gold responsive portfolio starter using HTML, CSS and vanilla JavaScript.
+
+## Interactions included
+- Animated typewriter role headline
+- Scroll reveal transitions
+- Animated skill meters and count-up stats
+- Project category filters
+- Reading progress indicator
+- Active navigation highlighting
+- Responsive mobile menu
+- Hover lift effects, floating elements and subtle cursor glow
+- Back-to-top control
+- Reduced-motion accessibility support
+
+## Preview
+Open `index.html` in a browser. Internet access is required for the Google Fonts import.
+
+## Publish on GitHub Pages
+1. Download and extract this ZIP.
+2. Open the `stonardbanda.github.io` repository on GitHub.
+3. Back up the old files first.
+4. Upload `index.html`, `styles.css`, and `script.js` to the repository root.
+5. Commit the changes to the branch configured for GitHub Pages.
+6. Wait for deployment, then open `https://stonardbanda.github.io`.
+
+## Personalise before publishing
+- Replace the initials portrait with your own photo.
+- Replace the biography, education, services and project placeholders with accurate information.
+- Adjust skill percentages to reflect your actual proficiency.
+- Replace `your.email@example.com` with your public contact email.
+- Add real project screenshots and project links.
+- Update social media URLs.
+
+## Add a profile photo
+Put a photo named `profile.jpg` in this folder. In `index.html`, replace the `<div class="portrait-frame"> ... </div>` block with:
+
+```html
+<div class="portrait-frame">
+  <img src="profile.jpg" alt="Portrait of Stonard Banda" style="width:100%;height:100%;object-fit:cover;">
+</div>
+```
+
+Only publish a photo and contact details you are comfortable making public.

@@ -1,90 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Stonard Banda - Software Engineering Student | Mulanje, Malawi</title>
-<meta name="description" content="Stonard Banda is a Software Engineering student from Mulanje, Malawi. Skilled in HTML, JavaScript, CSS, MySQL, Python, C#, C++. Open to internships and web development projects.">
-<meta name="keywords" content="Stonard Banda, Software Engineering Student, Mulanje Malawi, Web Developer, HTML CSS JavaScript Python">
-<meta name="author" content="Stonard Banda">
-  <meta name="google-site-verification" content="YwsFlxJg6PfQcz26LP5qIGIvD6usgEGhX3_mbmz2RP8" />
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-body{background:#f8fafc;color:#0f172a;line-height:1.6}
-nav{display:flex;justify-content:space-between;align-items:center;padding:20px 6%;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,0.05);position:sticky;top:0;z-index:10}
-.logo{font-weight:800;font-size:24px;border:3px solid #2563eb;border-radius:12px;padding:5px 12px;color:#0f172a}
-nav a{text-decoration:none;color:#334155;margin-left:20px;font-weight:500}
-.btn-primary{background:#2563eb;color:#fff!important;padding:12px 24px;border-radius:30px;text-decoration:none;display:inline-block;font-weight:600}
-.hero{display:flex;flex-wrap:wrap;align-items:center;padding:60px 6%;gap:40px;background:#fff}
-.hero-img{flex:1;min-width:280px;max-width:420px}
-.hero-img img{width:100%;border-radius:24px;box-shadow:0 20px 40px rgba(0,0,0,0.1);object-fit:cover}
-.hero-text{flex:1;min-width:300px}
-.badge{color:#2563eb;font-weight:700;letter-spacing:1px;font-size:13px;text-transform:uppercase;margin-bottom:16px;display:block}
-h1{font-size:42px;line-height:1.1;margin-bottom:20px}
-.hero-text p{color:#475569;font-size:18px;margin-bottom:24px;max-width:600px}
-.skills{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0}
-.skill{background:#e0f2fe;color:#0c4a6e;padding:8px 14px;border-radius:20px;font-size:14px;font-weight:600}
-.contact-bar{background:#f1f5f9;padding:40px 6%;display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between}
-.card{background:#fff;padding:30px;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,0.05);flex:1;min-width:250px}
-.card h3{margin-bottom:12px}
-.card p,.card a{color:#475569;text-decoration:none;word-break:break-all}
-footer{text-align:center;padding:30px;background:#fff;color:#94a3b8;font-size:14px}
-@media(max-width:768px){h1{font-size:30px}}
-</style>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Stonard Banda — Web Developer from Mulanje, Malawi, creating modern digital experiences.">
+<title>Stonard Banda — Creative Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<nav>
-<div class="logo">SB</div>
-<div>
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#contact">Contact</a>
-<a href="#contact" class="btn-primary">Hire Me</a>
-</div>
-</nav>
-
-<section class="hero" id="about">
-<div class="hero-img">
-<img src="profile.jpg" alt="Stonard Banda - Software Engineering Student">
-</div>
-<div class="hero-text">
-<span class="badge">Software Engineering Student</span>
-<h1>Stonard Banda — Software Engineering Student from Mulanje, Malawi.</h1>
-<p>I am interested in learning software engineering including web development. I build clean, efficient, and user-focused web applications using modern technologies.</p>
-<div class="skills" id="skills">
-<div class="skill">HTML</div>
-<div class="skill">JavaScript</div>
-<div class="skill">CSS</div>
-<div class="skill">MySQL</div>
-<div class="skill">Python</div>
-<div class="skill">C#</div>
-<div class="skill">C++</div>
-</div>
-<div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap">
-<a href="#contact" class="btn-primary">View My Projects →</a>
-<a href="mailto:stonardbanda98@gmail.com" style="border:1.5px solid #cbd5e1;padding:12px 24px;border-radius:30px;font-weight:600;text-decoration:none;color:#334155">Email Me</a>
-</div>
-</div>
+<div class="progress" id="progress"></div><div class="cursor-glow" id="cursorGlow"></div>
+<header class="header">
+  <a class="logo" href="#home"><span class="logo-icon">S</span> STONARD<span class="gold">.</span></a>
+  <button class="menu-btn" aria-label="Toggle navigation" aria-expanded="false"><i></i><i></i></button>
+  <nav class="nav">
+    <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#education">Education</a>
+    <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+  </nav>
+</header>
+<main>
+<section class="hero wrap" id="home">
+ <div class="hero-content">
+  <div class="availability reveal"><span class="pulse"></span> OPEN TO OPPORTUNITIES</div>
+  <p class="overline reveal delay-1">HELLO, WORLD. I'M</p>
+  <h1 class="reveal delay-2">Stonard<br><span class="gold">Banda<span class="period">.</span></span></h1>
+  <div class="role-line reveal delay-3">I'M A <span id="typedRole" class="gold"></span><span class="caret">|</span></div>
+  <p class="hero-description reveal delay-3">I turn ideas into elegant, interactive digital experiences. I build websites that look beautiful, feel intuitive and work everywhere.</p>
+  <div class="hero-buttons reveal delay-4"><a class="btn btn-gold magnetic" href="#projects">Explore my work <span>↗</span></a><a class="under-link" href="#about">Discover my story <span>↓</span></a></div>
+  <div class="hero-social reveal delay-4"><a href="https://github.com/stonardbanda" target="_blank" rel="noreferrer">GITHUB ↗</a><span></span><a href="#contact">LET'S CONNECT ↗</a></div>
+ </div>
+ <div class="hero-visual reveal delay-2">
+   <div class="visual-ring ring1"></div><div class="visual-ring ring2"></div><div class="visual-ring ring3"></div>
+   <div class="portrait-frame"><img class="portrait-photo" src="profile.jpg" alt="Stonard Banda, web developer"><div class="portrait-shine"></div><div class="portrait-label">STONARD BANDA<br><small>WEB DEVELOPER</small></div></div>
+   <div class="float-chip chip-code"><span class="chip-icon">&lt;/&gt;</span><div><b>Clean code</b><small>Thoughtfully crafted</small></div></div>
+   <div class="float-chip chip-creative"><span class="spark">✳</span><div><b>Creative mind</b><small>Curiosity in motion</small></div></div>
+   <div class="orbit-dot"></div><div class="visual-caption">MULANJE · MALAWI</div>
+ </div>
+ <a class="scroll-down" href="#about"><span class="scroll-wheel"></span> SCROLL TO EXPLORE</a>
 </section>
-
-<section class="contact-bar" id="contact">
-<div class="card">
-<h3>📍 Location</h3>
-<p>Blantyre, Malawi<br>Open to Internships<br>Available now</p>
-</div>
-<div class="card">
-<h3>📧 Contact</h3>
-<p>Email: stonardbanda98@gmail.com<br>Phone: +265 8972 86 321<br>LinkedIn: linkedin.com/in/stonard-banda</p>
-</div>
-<div class="card">
-<h3>💻 What I Do</h3>
-<p>Building responsive websites<br>Full-stack web development<br>Database design with MySQL<br>Learning and building daily</p>
-</div>
+<div class="ticker" aria-label="Areas of focus"><div class="ticker-track"><span>WEB DEVELOPMENT</span><b>✳</b><span>CREATIVE DESIGN</span><b>✳</b><span>DIGITAL EXPERIENCES</span><b>✳</b><span>CONTINUOUS LEARNING</span><b>✳</b><span>WEB DEVELOPMENT</span><b>✳</b><span>CREATIVE DESIGN</span><b>✳</b><span>DIGITAL EXPERIENCES</span><b>✳</b></div></div>
+<section class="section wrap" id="about">
+ <div class="section-top"><span class="eyebrow">01 / THE PERSON BEHIND THE PIXELS</span><span class="section-index">01 — 06</span></div>
+ <div class="two-col"><div><h2 class="section-title reveal">A little about<br><em>who I am.</em></h2><div class="about-stamp">✳<small>ALWAYS<br>LEARNING</small></div></div>
+ <div class="about-copy reveal"><p class="big-copy">I'm <span class="gold">Stonard Banda</span> — a web developer from Mulanje, Malawi, passionate about building useful, responsive and engaging digital experiences.</p><p>I am interested in software engineering, web development and cybersecurity. I enjoy learning new technologies, solving problems and turning ideas into clean, user-focused websites.</p><a class="inline-link" href="#contact">More about working together <span>↗</span></a></div></div>
+ <div class="stats-row"><div class="stat"><strong data-count="3">0</strong><span>CORE WEB LANGUAGES</span></div><div class="stat"><strong data-count="100">0</strong><span>PERCENT CURIOSITY</span></div><div class="stat"><strong>∞</strong><span>ROOM TO LEARN</span></div><div class="stat"><strong>24/7</strong><span>IDEAS IN PROGRESS</span></div></div>
 </section>
-
-<footer>
-<p>© 2026 Stonard Banda — Built with HTML, CSS & Passion</p>
-<p style="margin-top:8px">This site is public, searchable on Google - No login required</p>
-</footer>
-</body>
-</html>
+<section class="section skills-section" id="skills"><div class="wrap">
+ <div class="section-top"><span class="eyebrow">02 / MY TOOLKIT</span><span class="section-index">SKILLS & TECHNOLOGIES</span></div>
+ <div class="section-heading-row"><h2 class="section-title reveal">Skills that make<br><em>ideas happen.</em></h2><p class="section-intro reveal">A growing toolkit for designing, building and improving digital experiences. Progress bars are illustrative — adjust them to your actual experience.</p></div>
+ <div class="skill-layout"><div class="skill-list">
+  <div class="skill" data-level="85"><div class="skill-label"><b>HTML5</b><span>Structure & accessibility</span><strong>85%</strong></div><div class="skill-track"><i></i></div></div>
+  <div class="skill" data-level="75"><div class="skill-label"><b>CSS3</b><span>Layout & visual design</span><strong>75%</strong></div><div class="skill-track"><i></i></div></div>
+  <div class="skill" data-level="55"><div class="skill-label"><b>JavaScript</b><span>Interaction & logic</span><strong>55%</strong></div><div class="skill-track"><i></i></div></div>
+  <div class="skill" data-level="65"><div class="skill-label"><b>Git & GitHub</b><span>Version control & publishing</span><strong>65%</strong></div><div class="skill-track"><i></i></div></div>
+ </div><div class="tool-cloud"><span class="tool-tag tag-large">HTML</span><span class="tool-tag">CSS</span><span class="tool-tag tag-large">JavaScript</span><span class="tool-tag">Git</span><span class="tool-tag">GitHub</span><span class="tool-tag">Responsive UI</span><span class="tool-tag">Web design</span><span class="tool-tag">Problem solving</span><div class="cloud-note">ALWAYS ADDING<br>NEW TOOLS <b>↗</b></div></div></div>
+ <p class="hint">Change the skill levels and tools so they accurately represent your abilities.</p>
+</div></section>
+<section class="section wrap" id="services"><div class="section-top"><span class="eyebrow">03 / WHAT I DO</span><span class="section-index">SERVICES</span></div>
+ <h2 class="section-title reveal">Good ideas deserve<br><em>great execution.</em></h2>
+ <div class="service-grid">
+  <article class="service-card reveal"><span class="service-no">01</span><div class="service-symbol">⌘</div><h3>Website Development</h3><p>Responsive, accessible websites built to look and work beautifully across devices.</p><a href="#contact" aria-label="Ask about website development">↗</a></article>
+  <article class="service-card reveal delay-1"><span class="service-no">02</span><div class="service-symbol">◇</div><h3>Website Design</h3><p>Clean page layouts and considered visual details that make content easy to explore.</p><a href="#contact" aria-label="Ask about website design">↗</a></article>
+  <article class="service-card reveal delay-2"><span class="service-no">03</span><div class="service-symbol">✳</div><h3>Website Refresh</h3><p>Give an existing website a clearer structure, fresh appearance and improved experience.</p><a href="#contact" aria-label="Ask about website refresh">↗</a></article>
+ </div>
+</section>
+<section class="section projects-section" id="projects"><div class="wrap">
+ <div class="section-top"><span class="eyebrow">04 / SELECTED WORK</span><span class="section-index">PORTFOLIO</span></div>
+ <div class="section-heading-row"><h2 class="section-title reveal">Things I've<br><em>been creating.</em></h2><p class="section-intro reveal">A showcase area for your real websites, experiments and creative builds. Replace the sample cards with your work.</p></div>
+ <div class="filter-bar" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all">All work <span>03</span></button><button class="filter" data-filter="web">Websites</button><button class="filter" data-filter="app">Applications</button></div>
+ <div class="project-grid">
+  <article class="project-card reveal" data-category="web"><div class="project-art art-gold"><div class="mini-browser"><div class="mini-top"><i></i><i></i><i></i></div><div class="mini-hero"><small>YOUR BRAND / 2026</small><b>Make your<br><em>mark.</em></b><span></span><span></span><div class="mini-pill"></div></div></div><span class="project-art-label">01 / WEB CONCEPT</span></div><div class="project-bottom"><div><span>WEBSITE · HTML / CSS</span><h3>Project One</h3><p>A short description of your first website.</p></div><a href="#contact" aria-label="Discuss project one">↗</a></div></article>
+  <article class="project-card reveal delay-1" data-category="app"><div class="project-art art-blue"><div class="mini-dashboard"><div class="dash-nav"></div><div class="dash-panel"><i></i><i></i><i></i><div class="dash-graph"></div></div></div><span class="project-art-label">02 / APP CONCEPT</span></div><div class="project-bottom"><div><span>APPLICATION · JAVASCRIPT</span><h3>Project Two</h3><p>Describe an interactive project or app.</p></div><a href="#contact" aria-label="Discuss project two">↗</a></div></article>
+  <article class="project-card reveal delay-2" data-category="web"><div class="project-art art-plum"><div class="mini-phone"><div class="phone-head"></div><b>Simple.<br>Useful.<br><em>Beautiful.</em></b><i></i><i></i><div class="phone-block"></div></div><span class="project-art-label">03 / RESPONSIVE DESIGN</span></div><div class="project-bottom"><div><span>WEB DESIGN · RESPONSIVE</span><h3>Project Three</h3><p>Show a learning project or personal experiment.</p></div><a href="#contact" aria-label="Discuss project three">↗</a></div></article>
+ </div><p class="hint">These are CSS-made preview illustrations, not completed client projects. Add screenshots, project descriptions and working links.</p>
+</div></section>
+<section class="section wrap" id="education"><div class="section-top"><span class="eyebrow">05 / THE JOURNEY</span><span class="section-index">EDUCATION</span></div><div class="two-col"><h2 class="section-title reveal">Learning is<br><em>the journey.</em></h2><div class="timeline">
+ <article class="timeline-item reveal"><span class="timeline-year">YEAR — YEAR</span><h3>Your qualification / course</h3><p>Institution name · Location</p><small>Briefly describe what you studied or achieved.</small></article>
+ <article class="timeline-item reveal"><span class="timeline-year">YEAR — YEAR</span><h3>Additional training / certification</h3><p>Training provider · Location</p><small>Add relevant certificates, workshops or independent learning.</small></article>
+ <article class="timeline-item reveal"><span class="timeline-year">ONGOING</span><h3>Independent learning</h3><p>Web development · Online learning</p><small>Share what you are currently learning and exploring.</small></article>
+</div></div><p class="hint">Replace the sample entries with your real education and qualifications.</p></section>
+<section class="contact" id="contact"><div class="wrap contact-wrap"><div class="section-top"><span class="eyebrow">06 / LET'S MAKE IT HAPPEN</span><span class="section-index">CONTACT</span></div><h2 class="reveal">Have an idea?<br><em>Let's build it.</em></h2><p class="contact-lead reveal">I'm open to conversations, collaborations and exciting opportunities. Tell me what you're imagining.</p><a class="btn btn-gold contact-button magnetic" href="mailto:stonardbanda98@gmail.com">Start a conversation <span>↗</span></a>
+ <div class="contact-bottom"><div><span>EMAIL</span><a href="mailto:stonardbanda98@gmail.com">stonardbanda98@gmail.com</a><span class="contact-sub">PHONE</span><a href="tel:+265897286321">+265 897 286 321</a></div><div><span>FIND ME ONLINE</span><a href="https://github.com/stonardbanda" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/stonard-banda" target="_blank" rel="noreferrer">LinkedIn ↗</a><span class="contact-sub">LOCATION</span><span>Mulanje, Malawi</span></div><div class="big-s">S<span>.</span></div></div>
+</div></section>
+</main>
+<footer class="footer wrap"><a class="logo" href="#home"><span class="logo-icon">S</span> STONARD<span class="gold">.</span></a><span>Designed & developed with curiosity.</span><span>© <span id="year"></span> STONARD BANDA</span><a href="#home">BACK TO TOP ↑</a></footer>
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body></html>
