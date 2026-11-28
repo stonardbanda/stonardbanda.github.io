@@ -47,3 +47,7 @@ Only publish a photo and contact details you are comfortable making public.
 
 ## Interactive welcome and soundtrack
 Includes a cinematic female AI assistant image, browser text-to-speech, subtle synthesized electronic ambience, and a floating music player using `football-league-2026.mp3`. Browsers commonly block autoplay with sound until a visitor taps; **ENTER PROFILE** is the reliable way to start the voice and soundtrack. The available female voice depends on the visitor's device/browser. Confirm you have permission to publish and stream the soundtrack publicly.
+
+
+## Automatic welcome video
+The site now includes `welcome-video.mp4`. It attempts to autoplay when the page opens. Browsers generally require autoplay video to be muted, so visitors can tap **ENABLE SOUND** to hear the welcome narration. When the clip ends, the profile soundtrack attempts to start; if the browser blocks it, visitors can use the floating play button. Keep all files together in the GitHub Pages repository root.
