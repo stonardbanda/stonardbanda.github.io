@@ -27,9 +27,9 @@ Open `index.html` in a browser. Internet access is required for the Google Fonts
 
 ## Personalise before publishing
 - Replace the initials portrait with your own photo.
-- Replace the biography, education, services and project placeholders with accurate information.
+- Review the biography, education and project descriptions and keep them accurate as your experience grows.
 - Adjust skill percentages to reflect your actual proficiency.
-- Replace `your.email@example.com` with your public contact email.
+- Review the contact email before publishing.
 - Add real project screenshots and project links.
 - Update social media URLs.
 
@@ -43,3 +43,7 @@ Put a photo named `profile.jpg` in this folder. In `index.html`, replace the `<d
 ```
 
 Only publish a photo and contact details you are comfortable making public.
+
+
+## Interactive welcome and soundtrack
+Includes a cinematic female AI assistant image, browser text-to-speech, subtle synthesized electronic ambience, and a floating music player using `football-league-2026.mp3`. Browsers commonly block autoplay with sound until a visitor taps; **ENTER PROFILE** is the reliable way to start the voice and soundtrack. The available female voice depends on the visitor's device/browser. Confirm you have permission to publish and stream the soundtrack publicly.
